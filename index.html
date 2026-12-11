@@ -1,0 +1,98 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">
+<title>Cage Log · Keyholder</title>
+<meta name="description" content="You hold the code. Open to see the lock and run it."><meta property="og:title" content="Cage Log · Keyholder"><meta property="og:description" content="You hold the code. Open to see the lock and run it."><meta property="og:image" content="https://cagelogapp.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#07080a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ac:#ff3d8b;--mu:#8a8f9c}
+*{box-sizing:border-box}html,body{margin:0}body{font-family:Manrope,system-ui,sans-serif;color:#f2f2f5;background:radial-gradient(90% 30% at 50% 0%,#2a0f1a,transparent),#07080a;min-height:100vh;-webkit-tap-highlight-color:transparent}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.w{max-width:440px;margin:0 auto;padding:18px 18px 40px}
+.br{display:flex;align-items:center;gap:8px;font-weight:800;font-size:14px}.br i{width:24px;height:24px;border-radius:8px;background:linear-gradient(135deg,#ff7aae,#ff3d8b)}
+.st{margin-top:14px;border-radius:22px;padding:16px;color:#fff;background:radial-gradient(120% 120% at 100% 0%,#ff9ec4 0%,transparent 55%),linear-gradient(150deg,#ff3d8b,#8e1e4e);box-shadow:0 20px 36px -22px #ff3d8b}
+.st small{font-size:10px;font-weight:800;letter-spacing:.14em;opacity:.85}.st b{display:block;font-size:26px;margin-top:4px}.st .r{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}.st .r span{font-size:11px;font-weight:800;padding:5px 9px;border-radius:99px;background:rgba(255,255,255,.2)}
+.lb{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--mu);margin:20px 2px 8px}
+.gr{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tl{text-align:left;background:#121318;border:1px solid #1f222a;border-radius:16px;padding:12px;color:inherit;font:inherit;cursor:pointer}
+.tl .ic{width:34px;height:34px;border-radius:11px;background:#ff3d8b1f;color:var(--ac);display:flex;align-items:center;justify-content:center;margin-bottom:8px}.tl b{display:block;font-size:14px}.tl small{font-size:11px;color:var(--mu)}
+.tl.on{border-color:var(--ac)}
+.rel{width:100%;margin-top:8px;display:flex;align-items:center;gap:12px}.rel .ic{background:#fff;color:#c2185b;margin:0}.rel>svg{margin-left:auto;color:#555}
+.ft{text-align:center;font-size:11.5px;color:#6a6f7c;margin-top:16px;line-height:1.5}
+.dim{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none}.dim.on{display:block}
+.sh{position:fixed;left:0;right:0;bottom:0;max-width:480px;margin:0 auto;background:#121318;border-top:1px solid #23262e;border-radius:26px 26px 0 0;padding:10px 20px calc(22px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .25s}
+.sh.on{transform:none}.gp{width:40px;height:4px;border-radius:4px;background:#3a3f4a;margin:0 auto 12px}
+.sh h3{margin:0;font-size:20px}.sh p{margin:3px 0 0;font-size:12.5px;color:var(--mu)}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:14px}.seg button{padding:11px 0;border-radius:12px;background:#0c0d10;border:1px solid #23262e;font:inherit;font-weight:800;font-size:14px;color:#9a9fab}.seg button.on{background:linear-gradient(160deg,#ff7aae,#ff3d8b);color:#fff;border-color:transparent}
+.fl{display:block;margin-top:12px;border:1px solid #2a2e37;background:#0c0d10;border-radius:12px;padding:9px 12px}.fl small{display:block;font-size:10px;font-weight:800;letter-spacing:.12em;color:#9a95a0}
+.fl input{width:100%;border:0;background:none;color:#fff;font:inherit;font-size:15px;padding:3px 0 0;outline:none}
+.ne{display:flex;justify-content:space-between;margin-top:12px;font-size:12.5px;color:var(--mu)}.ne b{color:#fff}
+.go{width:100%;margin-top:14px;padding:15px;border-radius:99px;border:0;background:linear-gradient(135deg,#ff7aae,#ff3d8b);box-shadow:0 14px 30px -12px #ff3d8b;color:#fff;font:inherit;font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer}
+.go.sec{background:#1d1f26;box-shadow:none}
+.nt{font-size:11.5px;color:#6a6f7c;text-align:center;margin-top:10px}
+.code{display:flex;gap:8px;justify-content:center;margin:14px 0 4px}.code span{width:44px;height:58px;border-radius:12px;background:#0c0d10;border:1px solid #2a2e37;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800}
+.em{text-align:center;padding:60px 10px}.em b{display:block;font-size:22px;margin-top:12px}.em p{color:var(--mu);font-size:14px;line-height:1.5}
+.av{width:72px;height:72px;margin:0 auto;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:800;color:#fff;background:radial-gradient(circle at 35% 30%,#ff9ec4,#ff3d8b 55%,#9c1d55);box-shadow:0 0 0 6px #ff3d8b22,0 0 40px #ff3d8b88}
+.tst{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);background:#fff;color:#16171c;font-weight:700;font-size:13px;padding:10px 16px;border-radius:99px;transition:transform .25s}.tst.on{transform:translate(-50%,0)}
+</style></head><body><div class="w" id="app"></div><div class="dim" id="dim" onclick="closeSh()"></div><div class="sh" id="sh"></div><div class="tst" id="tst"></div>
+<script>
+var HR=36e5,DAY=864e5,ST=null,SEL=null;
+var I={clock:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4M9 2h6M12 2v3"/>',minus:'<path d="M5 12h14"/><circle cx="12" cy="12" r="10"/>',frz:'<path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1L19.1 4.9"/>',task:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>',bell:'<path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/>',eyeo:'<path d="M2 12s3.6-7 10-7c2 0 3.7.7 5.1 1.6M22 12s-3.6 7-10 7c-2 0-3.7-.7-5.1-1.6"/><path d="M4 20L20 4"/>',eye:'<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/>',lock:'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/>',send:'<path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/>',key:'<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/>',chev:'<path d="M9 18l6-6-6-6"/>'};
+function sv(k){return '<svg viewBox="0 0 24 24">'+I[k]+'</svg>'}
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function b64e(o){return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function b64d(t){t=String(t).replace(/-/g,'+').replace(/_/g,'/');while(t.length%4)t+='=';return JSON.parse(decodeURIComponent(escape(atob(t))))}
+function rh(n){var a=new Uint8Array(n);crypto.getRandomValues(a);return Array.prototype.map.call(a,function(x){return ('0'+x.toString(16)).slice(-2)}).join('')}
+function sig(k,m){var kb=new Uint8Array(k.match(/../g).map(function(h){return parseInt(h,16)}));return crypto.subtle.importKey('raw',kb,{name:'HMAC',hash:'SHA-256'},false,['sign']).then(function(key){return crypto.subtle.sign('HMAC',key,new TextEncoder().encode(m))}).then(function(s){var b=new Uint8Array(s).slice(0,16),t='';b.forEach(function(x){t+=String.fromCharCode(x)});return btoa(t).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')})}
+function toast(m){var e=document.getElementById('tst');e.textContent=m;e.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove('on')},2400)}
+function hh(h){return h>=24&&h%24===0?(h/24)+(h===24?' day':' days'):h+(h===1?' hour':' hours')}
+function fmtL(ms){if(ms<=0)return 'Time’s up';var d=Math.floor(ms/DAY),h=Math.floor(ms%DAY/HR),m=Math.floor(ms%HR/6e4);return d?d+'d '+h+'h left':h?h+'h '+m+'m left':m+' min left'}
+function fmtT(t){var d=new Date(t);return d.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'})+' · '+d.toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit',hour12:true})}
+function ago(t){var s=Date.now()-t;return s<6e4?'just now':s<HR?Math.floor(s/6e4)+' min ago':s<DAY?Math.floor(s/HR)+'h ago':Math.floor(s/DAY)+'d ago'}
+function save(){try{localStorage.setItem('kh.'+ST.i,JSON.stringify(ST));localStorage.setItem('kh.last',ST.i)}catch(e){}}
+function load(){var h=location.hash;
+ var m=h.match(/[#&]a=([A-Za-z0-9_\-]+\.[A-Za-z0-9_\-]+)/);if(m)return inbox(m[1]);
+ m=h.match(/[#&]h=([A-Za-z0-9_\-]+)/);
+ if(m){try{var o=b64d(m[1]),old=null;try{old=JSON.parse(localStorage.getItem('kh.'+o.i))}catch(e){}ST=old&&old.u>o.u?old:o;if(old&&old.u>o.u){}else if(old){ST.sent=old.sent||[]}save()}catch(e){}}
+ else{try{var id=localStorage.getItem('kh.last');if(id)ST=JSON.parse(localStorage.getItem('kh.'+id))}catch(e){}}
+ render()}
+function who(){return ST.n?esc(ST.n):'They'}
+function render(){var A=document.getElementById('app');
+ if(!ST){A.innerHTML='<div class="br"><i></i>Cage Log · Keyholder</div><div class="em"><div class="av">?</div><b>No lock here yet</b><p>Open the link you were sent in Cage Log to hold someone’s code.</p></div>';return}
+ var left=ST.f?null:ST.e-Date.now(),nm=ST.n?esc(ST.n).toUpperCase()+'’S':'THE';
+ A.innerHTML='<div class="br"><i></i>Cage Log · Keyholder</div><div class="st"><small>YOU HOLD '+nm+' CODE</small><b>'+(ST.f?'Frozen':fmtL(left))+'</b><div class="r"><span>Locked '+Math.max(0,Math.floor((Date.now()-ST.s)/DAY))+' days</span>'+(ST.f?'<span>Timer frozen</span>':'<span>Ends '+fmtT(ST.e)+'</span>')+(ST.hd?'<span>Timer hidden from '+(ST.n?esc(ST.n):'them')+'</span>':'')+'<span>Updated '+ago(ST.u)+'</span>'+(ST.ck?'<span>Check-in due '+fmtT(ST.ck)+'</span>':'')+'</div></div>'
+ +'<div class="lb">WHAT DO YOU WANT TO DO?</div><div class="gr">'
+ +tile('add','clock','Add time','Make it longer')+tile('sub','minus','Take off time','A reward')
+ +tile(ST.f?'unfrz':'frz','frz',ST.f?'Unfreeze':'Freeze',ST.f?'Timer counts again':'Timer stops counting')+tile('task','task','Give a task','Shows in their tasks')
+ +tile('ck','bell','Ask a check-in','Miss it, time is added')+tile(ST.hd?'show':'hide',ST.hd?'eye':'eyeo',ST.hd?'Show the timer':'Hide the timer',ST.hd?'Let them see it again':'They won’t know when')
+ +'</div><button class="tl rel" onclick="openSh(\'rel\')"><span class="ic">'+sv('lock')+'</span><span><b>Release early</b><small>Lets them get the code now</small></span>'+sv('chev')+'</button>'
+ +'<button class="tl rel" onclick="openSh(\'code\')"><span class="ic" style="background:#1d1f26;color:#fff">'+sv('key')+'</span><span><b>See the code</b><small>If you’re together, open it yourself</small></span>'+sv('chev')+'</button>'
+ +'<div class="ft">Nothing is stored online. This page keeps the lock on this browser.<br>Bookmark it to come back. Ask '+(ST.n?esc(ST.n):'them')+' to send their status for the latest time.</div>'}
+function tile(a,ic,t,s){return '<button class="tl" onclick="openSh(\''+a+'\')"><span class="ic">'+sv(ic)+'</span><b>'+t+'</b><small>'+s+'</small></button>'}
+var OPT={add:[[1,'+1h'],[12,'+12h'],[24,'+1d'],[48,'+2d']],sub:[[1,'−1h'],[12,'−12h'],[24,'−1d'],[48,'−2d']],ck:[[1,'1h'],[3,'3h'],[6,'6h'],[12,'12h']],pen:[[12,'+12h'],[24,'+1d'],[48,'+2d'],[72,'+3d']]};
+var TT={add:['Add time',''],sub:['Take off time',''],frz:['Freeze the timer','Their countdown stops until you unfreeze it.'],unfrz:['Unfreeze the timer','Their countdown starts again.'],task:['Give a task','It shows in their task list.'],ck:['Ask a check-in','They have to open the app and check in.'],hide:['Hide the timer','They won’t see how much time is left.'],show:['Show the timer','They can see the time left again.'],rel:['Release early','Their app gives them the code now.']};
+function openSh(a){var E=document.getElementById('sh'),h='<div class="gp"></div>';SEL={a:a,v:a==='add'||a==='sub'?24:a==='ck'?3:0,p:24,f:'daily'};
+ if(a==='code'){var c=String(ST.c||'');h+='<h3>The code</h3><p>Only use it if you’re opening the lockbox yourself.</p><div class="code">'+c.split('').map(function(d){return '<span>'+d+'</span>'}).join('')+'</div><button class="go sec" onclick="closeSh()">Close</button>'}
+ else{var t=TT[a];h+='<h3>'+t[0]+'</h3><p>'+(t[1]||(who()+' gets this when they tap your link.'))+'</p>';
+  if(OPT[a])h+=seg(a);
+  if(a==='ck')h+='<p style="margin-top:12px">If they miss it, add:</p>'+seg('pen');
+  if(a==='task')h+='<label class="fl"><small>TASK</small><input id="tt" maxlength="80" placeholder="e.g. 50 push-ups"></label><div class="seg" style="grid-template-columns:1fr 1fr"><button class="on" id="fd" onclick="SEL.f=\'daily\';this.classList.add(\'on\');document.getElementById(\'fw\').classList.remove(\'on\')">Daily</button><button id="fw" onclick="SEL.f=\'weekly\';this.classList.add(\'on\');document.getElementById(\'fd\').classList.remove(\'on\')">Weekly</button></div>';
+  h+='<label class="fl"><small>MESSAGE · OPTIONAL</small><input id="mm" maxlength="140" placeholder="Say something"></label>';
+  if(a==='add'||a==='sub')h+='<div class="ne" id="ne"></div>';
+  h+='<button class="go" onclick="send()">'+sv('send')+' Send to '+(ST.n?esc(ST.n):'them')+'</button><div class="nt">Opens WhatsApp, Messages or any app.</div>'}
+ E.innerHTML=h;E.classList.add('on');document.getElementById('dim').classList.add('on');ne()}
+function seg(k){return '<div class="seg">'+OPT[k].map(function(o){var cur=k==='pen'?SEL.p:SEL.v;return '<button class="'+(o[0]===cur?'on':'')+'" onclick="pick(\''+k+'\','+o[0]+',this)">'+o[1]+'</button>'}).join('')+'</div>'}
+function pick(k,v,b){if(k==='pen')SEL.p=v;else SEL.v=v;Array.prototype.forEach.call(b.parentNode.children,function(x){x.classList.toggle('on',x===b)});ne()}
+function ne(){var e=document.getElementById('ne');if(!e||ST.f)return;var n=ST.e+(SEL.a==='add'?1:-1)*SEL.v*HR;e.innerHTML='<span>New end</span><span><b>'+fmtT(Math.max(Date.now(),n))+'</b></span>'}
+function closeSh(){document.getElementById('sh').classList.remove('on');document.getElementById('dim').classList.remove('on')}
+function send(){var a=SEL.a,m=(document.getElementById('mm')||{}).value||'',o={i:ST.i,a:a,t:Date.now(),n:rh(6)};if(m.trim())o.m=m.trim();
+ if(a==='add'||a==='sub'||a==='ck')o.v=SEL.v;if(a==='ck')o.p=SEL.p;
+ if(a==='task'){var tt=(document.getElementById('tt').value||'').trim();if(!tt){toast('Type a task first');return}o.v={t:tt,f:SEL.f}}
+ var raw=b64e(o);sig(ST.k,raw).then(function(sg){var url=location.origin+location.pathname+'#a='+raw+'.'+sg,txt=(ST.kn?ST.kn+' sent you something on Cage Log. ':'Your keyholder sent you something on Cage Log. ')+'Tap to apply: ';
+  function done(){if(a==='add')ST.e+=SEL.v*HR;if(a==='sub')ST.e-=SEL.v*HR;if(a==='frz'){ST.f=1;ST.fl=ST.e-Date.now()}if(a==='unfrz'){ST.f=0;if(ST.fl!=null)ST.e=Date.now()+ST.fl}if(a==='hide')ST.hd=1;if(a==='show')ST.hd=0;if(a==='ck')ST.ck=Date.now()+SEL.v*HR;if(a==='rel')ST.e=Date.now();save();closeSh();render()}
+  if(navigator.share)navigator.share({text:txt,url:url}).then(done).catch(function(e){if(e&&e.name!=='AbortError'){copy(url);done()}});else{copy(url);done()}})}
+function copy(u){try{navigator.clipboard.writeText(u);toast('Link copied. Paste it in your chat.')}catch(e){prompt('Copy this link',u)}}
+function inbox(p){var A=document.getElementById('app'),o=null;try{o=b64d(p.split('.')[0])}catch(e){}
+ var intent='intent://k?p='+p+'#Intent;scheme=cagelog;package=com.chastitylog.app;end',isA=/android/i.test(navigator.userAgent);
+ A.innerHTML='<div class="br"><i></i>Cage Log</div><div class="em"><div class="av">'+sv('lock').replace('<svg','<svg style="width:30px;height:30px"')+'</div><b>A message from your keyholder</b><p>Open it in Cage Log to apply it.</p>'+(isA?'<a class="go" style="text-decoration:none" href="'+intent+'">Open in Cage Log</a>':'')+'<button class="go sec" onclick="copy(location.href)">Copy link</button><p style="font-size:12px">If the button doesn’t work, copy the link, open Cage Log and tap “Paste from keyholder”.</p></div>'}
+load();setInterval(function(){if(ST&&!document.getElementById('sh').classList.contains('on'))render()},30000);
+window.addEventListener('hashchange',load);
+</script></body></html>
