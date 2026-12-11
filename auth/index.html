@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Cage Log · Sign in</title>
+<style>body{margin:0;font-family:system-ui,sans-serif;background:radial-gradient(90% 30% at 50% 0%,#2a0f1a,transparent),#07080a;color:#f2f2f5;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center}.w{padding:24px;max-width:380px}.av{width:64px;height:64px;margin:0 auto 16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff9ec4,#ff3d8b 55%,#9c1d55);box-shadow:0 0 34px #ff3d8b88}h1{font-size:22px;margin:0}p{color:#9a9fab;font-size:14px;line-height:1.5}a.b{display:block;margin-top:18px;padding:15px;border-radius:99px;background:linear-gradient(135deg,#ff7aae,#ff3d8b);color:#fff;font-weight:800;text-decoration:none}</style></head>
+<body><div class="w"><div class="av"></div><h1>Signing you in…</h1><p id="t">Opening Cage Log.</p><a class="b" id="go" href="#">Open Cage Log</a><p style="font-size:12px">Signing in on the keyholder website instead? <a id="web" href="/" style="color:#ff7aae">Continue on the web</a></p></div>
+<script>
+var l=location.href,i='intent://auth?l='+encodeURIComponent(l)+'#Intent;scheme=cagelog;package=com.chastitylog.app;end';
+document.getElementById('go').href=/android/i.test(navigator.userAgent)?i:'cagelog://auth?l='+encodeURIComponent(l);
+document.getElementById('web').href='/?auth='+encodeURIComponent(l)+(location.hash||'');
+try{if(localStorage.getItem('kh.signin')){location.replace('/?auth='+encodeURIComponent(l))}else if(/android/i.test(navigator.userAgent))setTimeout(function(){location.href=i},300)}catch(e){}
+</script></body></html>
